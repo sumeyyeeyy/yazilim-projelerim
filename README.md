@@ -7,3 +7,6 @@ Bu depoyu şimdiye kadar yaptığım projeleri ve yazdığım kodları bir arada
 Amacım yalnızca yaptığım projeleri biriktirmek değil, aynı zamanda zaman içinde kendimi ne kadar geliştirdiğimi görebilmek. Küçük veya büyük fark etmeksizin üzerinde çalıştığım projeleri burada saklamak ve öğrendiklerimi unutmadan geliştirmeye devam etmek istiyorum.
 
 İleride daha kapsamlı projeler geliştirmek, farklı yazılım dillerini öğrenmek ve bu alanda kendime güzel bir yer edinmek istiyorum.
+
+
+dikey-menu.html
